@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Four vertices is the smallest possible graph order. The universal comparison includes tied longest cycles, and a chord cannot be a loop or a cycle edge.",
+      "clause": "graph",
+      "conclusion": "There exist two vertices of the chosen cycle that are adjacent in the graph, and their unordered edge is absent from the cycle edge list.",
+      "definitions": "Three-connectivity means at least four vertices and connectivity after deleting any set of fewer than three vertices. Mathlib walks encode closed cycles and list their edges and support.",
+      "dependencies": "The assigned file imports Mathlib simple graph connectivity. Its finite deletion, walk cycle, length, support, symmetric edge and graph adjacency predicates were compiled under Lean 4.35.0.",
+      "hypotheses": "The graph has three-vertex-connectivity, the selected walk is a cycle, and every cycle with any base vertex has length at most the selected cycle length.",
+      "nonvacuity": "The complete graph on four vertices is three-connected and has a cycle of length four. Both diagonals of this four-cycle are chords, so the predicates and conclusion have a concrete instance.",
+      "quantifiers": "The statement ranges over every finite simple graph and every closed walk that is a cycle, including each cycle tied for maximum length.",
+      "scope_and_credit": "The original Garden revision, attributed to mdevos as the editor, states Thomassen’s conjecture. Wu and Zhang in arXiv 2502.10657v1 page two credit Carsten Thomassen and 1976.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four vertices is the smallest possible graph order. The universal comparison includes tied longest cycles, and a chord cannot be a loop or a cycle edge.",
+      "clause": "order",
+      "conclusion": "There exist two vertices of the chosen cycle that are adjacent in the graph, and their unordered edge is absent from the cycle edge list.",
+      "definitions": "Three-connectivity means at least four vertices and connectivity after deleting any set of fewer than three vertices. Mathlib walks encode closed cycles and list their edges and support.",
+      "dependencies": "The assigned file imports Mathlib simple graph connectivity. Its finite deletion, walk cycle, length, support, symmetric edge and graph adjacency predicates were compiled under Lean 4.35.0.",
+      "hypotheses": "The graph has three-vertex-connectivity, the selected walk is a cycle, and every cycle with any base vertex has length at most the selected cycle length.",
+      "nonvacuity": "The complete graph on four vertices is three-connected and has a cycle of length four. Both diagonals of this four-cycle are chords, so the predicates and conclusion have a concrete instance.",
+      "quantifiers": "The statement ranges over every finite simple graph and every closed walk that is a cycle, including each cycle tied for maximum length.",
+      "scope_and_credit": "The original Garden revision, attributed to mdevos as the editor, states Thomassen’s conjecture. Wu and Zhang in arXiv 2502.10657v1 page two credit Carsten Thomassen and 1976.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four vertices is the smallest possible graph order. The universal comparison includes tied longest cycles, and a chord cannot be a loop or a cycle edge.",
+      "clause": "deletion",
+      "conclusion": "There exist two vertices of the chosen cycle that are adjacent in the graph, and their unordered edge is absent from the cycle edge list.",
+      "definitions": "Three-connectivity means at least four vertices and connectivity after deleting any set of fewer than three vertices. Mathlib walks encode closed cycles and list their edges and support.",
+      "dependencies": "The assigned file imports Mathlib simple graph connectivity. Its finite deletion, walk cycle, length, support, symmetric edge and graph adjacency predicates were compiled under Lean 4.35.0.",
+      "hypotheses": "The graph has three-vertex-connectivity, the selected walk is a cycle, and every cycle with any base vertex has length at most the selected cycle length.",
+      "nonvacuity": "The complete graph on four vertices is three-connected and has a cycle of length four. Both diagonals of this four-cycle are chords, so the predicates and conclusion have a concrete instance.",
+      "quantifiers": "The statement ranges over every finite simple graph and every closed walk that is a cycle, including each cycle tied for maximum length.",
+      "scope_and_credit": "The original Garden revision, attributed to mdevos as the editor, states Thomassen’s conjecture. Wu and Zhang in arXiv 2502.10657v1 page two credit Carsten Thomassen and 1976.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four vertices is the smallest possible graph order. The universal comparison includes tied longest cycles, and a chord cannot be a loop or a cycle edge.",
+      "clause": "every",
+      "conclusion": "There exist two vertices of the chosen cycle that are adjacent in the graph, and their unordered edge is absent from the cycle edge list.",
+      "definitions": "Three-connectivity means at least four vertices and connectivity after deleting any set of fewer than three vertices. Mathlib walks encode closed cycles and list their edges and support.",
+      "dependencies": "The assigned file imports Mathlib simple graph connectivity. Its finite deletion, walk cycle, length, support, symmetric edge and graph adjacency predicates were compiled under Lean 4.35.0.",
+      "hypotheses": "The graph has three-vertex-connectivity, the selected walk is a cycle, and every cycle with any base vertex has length at most the selected cycle length.",
+      "nonvacuity": "The complete graph on four vertices is three-connected and has a cycle of length four. Both diagonals of this four-cycle are chords, so the predicates and conclusion have a concrete instance.",
+      "quantifiers": "The statement ranges over every finite simple graph and every closed walk that is a cycle, including each cycle tied for maximum length.",
+      "scope_and_credit": "The original Garden revision, attributed to mdevos as the editor, states Thomassen’s conjecture. Wu and Zhang in arXiv 2502.10657v1 page two credit Carsten Thomassen and 1976.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four vertices is the smallest possible graph order. The universal comparison includes tied longest cycles, and a chord cannot be a loop or a cycle edge.",
+      "clause": "maximum",
+      "conclusion": "There exist two vertices of the chosen cycle that are adjacent in the graph, and their unordered edge is absent from the cycle edge list.",
+      "definitions": "Three-connectivity means at least four vertices and connectivity after deleting any set of fewer than three vertices. Mathlib walks encode closed cycles and list their edges and support.",
+      "dependencies": "The assigned file imports Mathlib simple graph connectivity. Its finite deletion, walk cycle, length, support, symmetric edge and graph adjacency predicates were compiled under Lean 4.35.0.",
+      "hypotheses": "The graph has three-vertex-connectivity, the selected walk is a cycle, and every cycle with any base vertex has length at most the selected cycle length.",
+      "nonvacuity": "The complete graph on four vertices is three-connected and has a cycle of length four. Both diagonals of this four-cycle are chords, so the predicates and conclusion have a concrete instance.",
+      "quantifiers": "The statement ranges over every finite simple graph and every closed walk that is a cycle, including each cycle tied for maximum length.",
+      "scope_and_credit": "The original Garden revision, attributed to mdevos as the editor, states Thomassen’s conjecture. Wu and Zhang in arXiv 2502.10657v1 page two credit Carsten Thomassen and 1976.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four vertices is the smallest possible graph order. The universal comparison includes tied longest cycles, and a chord cannot be a loop or a cycle edge.",
+      "clause": "ends",
+      "conclusion": "There exist two vertices of the chosen cycle that are adjacent in the graph, and their unordered edge is absent from the cycle edge list.",
+      "definitions": "Three-connectivity means at least four vertices and connectivity after deleting any set of fewer than three vertices. Mathlib walks encode closed cycles and list their edges and support.",
+      "dependencies": "The assigned file imports Mathlib simple graph connectivity. Its finite deletion, walk cycle, length, support, symmetric edge and graph adjacency predicates were compiled under Lean 4.35.0.",
+      "hypotheses": "The graph has three-vertex-connectivity, the selected walk is a cycle, and every cycle with any base vertex has length at most the selected cycle length.",
+      "nonvacuity": "The complete graph on four vertices is three-connected and has a cycle of length four. Both diagonals of this four-cycle are chords, so the predicates and conclusion have a concrete instance.",
+      "quantifiers": "The statement ranges over every finite simple graph and every closed walk that is a cycle, including each cycle tied for maximum length.",
+      "scope_and_credit": "The original Garden revision, attributed to mdevos as the editor, states Thomassen’s conjecture. Wu and Zhang in arXiv 2502.10657v1 page two credit Carsten Thomassen and 1976.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four vertices is the smallest possible graph order. The universal comparison includes tied longest cycles, and a chord cannot be a loop or a cycle edge.",
+      "clause": "edge",
+      "conclusion": "There exist two vertices of the chosen cycle that are adjacent in the graph, and their unordered edge is absent from the cycle edge list.",
+      "definitions": "Three-connectivity means at least four vertices and connectivity after deleting any set of fewer than three vertices. Mathlib walks encode closed cycles and list their edges and support.",
+      "dependencies": "The assigned file imports Mathlib simple graph connectivity. Its finite deletion, walk cycle, length, support, symmetric edge and graph adjacency predicates were compiled under Lean 4.35.0.",
+      "hypotheses": "The graph has three-vertex-connectivity, the selected walk is a cycle, and every cycle with any base vertex has length at most the selected cycle length.",
+      "nonvacuity": "The complete graph on four vertices is three-connected and has a cycle of length four. Both diagonals of this four-cycle are chords, so the predicates and conclusion have a concrete instance.",
+      "quantifiers": "The statement ranges over every finite simple graph and every closed walk that is a cycle, including each cycle tied for maximum length.",
+      "scope_and_credit": "The original Garden revision, attributed to mdevos as the editor, states Thomassen’s conjecture. Wu and Zhang in arXiv 2502.10657v1 page two credit Carsten Thomassen and 1976.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ec81d5239f0465b12fa3458912f9c9b138be025af3bcfb91f00f1381803864d7",
+  "repository": "lean4human/L4H-20261222-035351-06B3-ThomassenEveryLongestCycleHasAChord",
+  "reviewer_operation": "site-review-APagUcgoc1bCLHJ1xwduaz5pch4sfjO0gtuIa8P3RR0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The statement ranges over every finite simple graph and every closed walk that is a cycle, including each cycle tied for maximum length. Three-connectivity means at least four vertices and connectivity after deleting any set of fewer than three vertices. Mathlib walks encode closed cycles and list their edges and support. The graph has three-vertex-connectivity, the selected walk is a cycle, and every cycle with any base vertex has length at most the selected cycle length. There exist two vertices of the chosen cycle that are adjacent in the graph, and their unordered edge is absent from the cycle edge list. Four vertices is the smallest possible graph order. The universal comparison includes tied longest cycles, and a chord cannot be a loop or a cycle edge. The complete graph on four vertices is three-connected and has a cycle of length four. Both diagonals of this four-cycle are chords, so the predicates and conclusion have a concrete instance. The assigned file imports Mathlib simple graph connectivity. Its finite deletion, walk cycle, length, support, symmetric edge and graph adjacency predicates were compiled under Lean 4.35.0. The original Garden revision, attributed to mdevos as the editor, states Thomassen’s conjecture. Wu and Zhang in arXiv 2502.10657v1 page two credit Carsten Thomassen and 1976.",
+  "source_digest": "7dd0799984213ab2b0039bdfcbf604d5848f8c0cc6db4951fd5d26b6bc42f71b",
+  "target_id": "proposition"
+}
