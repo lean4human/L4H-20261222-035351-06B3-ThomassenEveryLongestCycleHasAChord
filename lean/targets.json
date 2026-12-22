@@ -9,5 +9,33 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-035351-06B3-ThomassenEveryLongestCycleHasAChord",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "70fabc1373b0bba0a14ea912d78c3c48d35d7110704f233bebaf0b6248d1a398",
+      "source": {
+        "revision": "78d34b3eab8e519543856b0b1b938140aafc6fca",
+        "path": "README.md",
+        "sha256": "7dd0799984213ab2b0039bdfcbf604d5848f8c0cc6db4951fd5d26b6bc42f71b",
+        "authors": [
+          "Carsten Thomassen"
+        ],
+        "locator": "Open Problem Garden 700, opening conjecture",
+        "prior_credit": "Carsten Thomassen proposed the conjecture. The Open Problem Garden note was posted by mdevos. Thomassen later proved that at least one longest cycle has a chord."
+      },
+      "reading": {
+        "en": {
+          "statement": "In every finite simple 3-vertex-connected undirected graph, does every cycle of maximum length have a chord? The requirement applies to each cycle attaining the maximum, including all ties.",
+          "title": "Does every longest cycle in a three-connected graph have a chord?",
+          "value": "The conjecture asks whether any cycle tied for maximum length can lack a chord, even when another longest cycle has one."
+        },
+        "zh": {
+          "statement": "在任意有限三连通简单无向图中，是否每个最长圈都有弦？若有多个圈并列最长，要求每一个都有弦。",
+          "title": "三连通图的每个最长圈都有弦吗？",
+          "value": "如果有多个圈并列最长，其中一个有弦，另一个能否没有弦？这正是一般猜想尚需解决的情形。"
+        }
+      }
+    }
+  }
 }
