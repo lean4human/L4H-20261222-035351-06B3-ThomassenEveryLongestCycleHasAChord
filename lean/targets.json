@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "70fabc1373b0bba0a14ea912d78c3c48d35d7110704f233bebaf0b6248d1a398",
-      "source": {
-        "revision": "78d34b3eab8e519543856b0b1b938140aafc6fca",
-        "path": "README.md",
-        "sha256": "7dd0799984213ab2b0039bdfcbf604d5848f8c0cc6db4951fd5d26b6bc42f71b",
-        "authors": [
-          "Carsten Thomassen"
-        ],
-        "locator": "Open Problem Garden 700, opening conjecture",
-        "prior_credit": "Carsten Thomassen proposed the conjecture. The Open Problem Garden note was posted by mdevos. Thomassen later proved that at least one longest cycle has a chord."
-      },
       "reading": {
         "en": {
           "statement": "In every finite simple 3-vertex-connected undirected graph, does every cycle of maximum length have a chord? The requirement applies to each cycle attaining the maximum, including all ties.",
@@ -35,7 +23,43 @@
           "title": "三连通图的每个最长圈都有弦吗？",
           "value": "如果有多个圈并列最长，其中一个有弦，另一个能否没有弦？这正是一般猜想尚需解决的情形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Three vertices are excluded. The empty deletion set requires the original graph to be connected. Reversing or rotating a cycle changes neither its length nor the set of available chords.",
+        "correspondence": {
+          "conclusion": "In every finite simple 3-vertex-connected undirected graph, does every cycle of maximum length have a chord? The requirement applies to each cycle attaining the maximum, including all ties.",
+          "correspondence": "The maximum compares lengths with every cycle at every base vertex. The universal quantifier on the chosen cycle retains ties. The chord is an unordered edge outside the edge list with both endpoints in the support.",
+          "definitions": "Graphs are finite, simple and undirected. A three-connected graph has at least four vertices and remains connected after any deletion of at most two vertices. A cycle has no repeated vertex except for closing the cycle. Length counts edges. A chord is an edge joining two vertices of the cycle that does not belong to the cycle.",
+          "hypotheses": "Three vertices are excluded. The empty deletion set requires the original graph to be connected. Reversing or rotating a cycle changes neither its length nor the set of available chords.",
+          "reviewer": "site-review-APagUcgoc1bCLHJ1xwduaz5pch4sfjO0gtuIa8P3RR0",
+          "scope": "The maximum compares lengths with every cycle at every base vertex. The universal quantifier on the chosen cycle retains ties. The chord is an unordered edge outside the edge list with both endpoints in the support.",
+          "source_statement": "In every finite simple 3-vertex-connected undirected graph, does every cycle of maximum length have a chord? The requirement applies to each cycle attaining the maximum, including all ties."
+        },
+        "dependencies": "Mathlib finite sets, simple graphs, induced subgraphs, connectivity and cycles.",
+        "domains": "Graphs are finite, simple and undirected. A three-connected graph has at least four vertices and remains connected after any deletion of at most two vertices. A cycle has no repeated vertex except for closing the cycle. Length counts edges. A chord is an edge joining two vertices of the cycle that does not belong to the cycle.",
+        "evidence": {
+          "audit_sha256": "e6259df7750455692367fda434f85495db9b53af773b05fbb7cf20bf03a8917a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ec81d5239f0465b12fa3458912f9c9b138be025af3bcfb91f00f1381803864d7"
+        },
+        "nonvacuity": "The complete graph on four vertices satisfies the hypotheses. Its cycles of length four have both diagonals available.",
+        "preparer": "site-publication-78d34b3eab8e519543856b0b1b938140aafc6fca",
+        "reviewer": "site-review-APagUcgoc1bCLHJ1xwduaz5pch4sfjO0gtuIa8P3RR0",
+        "source_sha256": "7dd0799984213ab2b0039bdfcbf604d5848f8c0cc6db4951fd5d26b6bc42f71b",
+        "target_digest": "70fabc1373b0bba0a14ea912d78c3c48d35d7110704f233bebaf0b6248d1a398"
+      },
+      "source": {
+        "authors": [
+          "Carsten Thomassen"
+        ],
+        "locator": "Open Problem Garden 700, opening conjecture",
+        "path": "README.md",
+        "prior_credit": "Carsten Thomassen proposed the conjecture. The Open Problem Garden note was posted by mdevos. Thomassen later proved that at least one longest cycle has a chord.",
+        "revision": "78d34b3eab8e519543856b0b1b938140aafc6fca",
+        "sha256": "7dd0799984213ab2b0039bdfcbf604d5848f8c0cc6db4951fd5d26b6bc42f71b"
+      },
+      "state": "ready",
+      "target_digest": "70fabc1373b0bba0a14ea912d78c3c48d35d7110704f233bebaf0b6248d1a398"
     }
   }
 }
